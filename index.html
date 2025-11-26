@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form Pendaftaran Santri</title>
+  <link rel="icon" href="/images/iconHawarie.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <form id="multiStepForm" enctype="multipart/form-data">
+
+    <!-- ================= SLIDE 1 — DATA SANTRI ================= -->
+    <div class="form-slide active" id="slide1">
+      <h2>Data Santri</h2>
+
+      <label>Nama Santri</label>
+      <input type="text" id="namaSantri" name="namaSantri">
+
+      <label>Tempat Tanggal Lahir</label>
+      <input type="text" id="TTL" name="TTL">
+
+      <label>Pendidikan Sekarang</label>
+      <input type="text" id="pendidikanSantri" name="pendidikanSantri">
+
+      <label>Sekolah Asal</label>
+      <input type="text" id="SekolahAsal" name="SekolahAsal">
+
+      <label>NIK Santri</label>
+      <input type="text" id="NIKSantri" name="NIKSantri">
+
+      <label>NISN Santri</label>
+      <input type="text" id="NISNSantri" name="NISNSantri">
+
+      <label>Jenjang</label>
+      <select id="jenjang" name="jenjang">
+        <option value="">-- Pilih Jenjang --</option>
+        <option>SD</option>
+        <option>SMP</option>
+        <option>SMA</option>
+      </select>
+
+      <label>Jenis Kelamin</label>
+      <select id="jenisKelamin" name="jenisKelamin">
+        <option value="">-- Pilih Jenis Kelamin --</option>
+        <option>Laki-Laki</option>
+        <option>Perempuan</option>
+      </select>
+
+      <label>Alamat</label>
+      <textarea id="alamat" name="alamat"></textarea>
+
+      <hr>
+
+      <label>Foto Santri</label>
+      <input type="file" id="foto1" name="foto1">
+
+      <label>Akte Kelahiran</label>
+      <input type="file" id="akte" name="akte">
+
+      <label>Kartu Keluarga</label>
+      <input type="file" id="kk" name="kk">
+
+      <label>Ijazah</label>
+      <input type="file" id="ijazah" name="ijazah">
+
+      <label class="checkbox">
+        <input type="checkbox" id="buktiBayar" name="buktiBayar"> Saya sudah membayar formulir
+      </label>
+
+      <label>Bukti Pembayaran</label>
+      <input type="file" id="buktiBayarFile" name="buktiBayarFile">
+
+      <button type="button" id="nextButton">Next ➜</button>
+    </div>
+
+    <!-- ================= SLIDE 2 — DATA WALI ================= -->
+    <div class="form-slide" id="slide2">
+      <h2>Data Orang Tua / Wali</h2>
+
+      <h3>Data Ayah</h3>
+      <label>Nama Ayah</label>
+      <input type="text" id="namaAyah" name="namaAyah">
+
+      <label>Pekerjaan Ayah</label>
+      <input type="text" id="pekerjaanAyah" name="pekerjaanAyah">
+
+      <label>NIK Ayah</label>
+      <input type="text" id="NIKAyah" name="NIKAyah">
+
+      <label>Penghasilan Ayah</label>
+      <input type="text" id="penghasilanAyah" name="penghasilanAyah">
+
+      <label>Pendidikan Ayah</label>
+      <input type="text" id="pendidikanAyah" name="pendidikanAyah">
+
+      <label>Nomor HP Ayah</label>
+      <input type="text" id="NoAyah" name="NoAyah">
+
+      <h3>Data Ibu</h3>
+      <label>Nama Ibu</label>
+      <input type="text" id="namaIbu" name="namaIbu">
+
+      <label>Pekerjaan Ibu</label>
+      <input type="text" id="pekerjaanIbu" name="pekerjaanIbu">
+
+      <label>NIK Ibu</label>
+      <input type="text" id="NIKIbu" name="NIKIbu">
+
+      <label>Penghasilan Ibu</label>
+      <input type="text" id="penghasilanIbu" name="penghasilanIbu">
+
+      <label>Pendidikan Ibu</label>
+      <input type="text" id="pendidikanIbu" name="pendidikanIbu">
+
+      <label>Nomor HP Ibu</label>
+      <input type="text" id="NoIbu" name="NoIbu">
+
+      <button type="button" id="prevButton">⬅ Back</button>
+      <button type="submit">Submit</button>
+    </div>
+  </form>
+
+  <script src="script.js"></script>
+</body>
+</html>
